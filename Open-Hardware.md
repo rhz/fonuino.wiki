@@ -1,0 +1,10 @@
+Here we will document the hardware choices and specifications for the Foniuno.
+
+A useful reference is the [list of ARM microarchitectures](https://en.wikipedia.org/wiki/List_of_ARM_microarchitectures) at Wikipedia.
+
+How much would it cost to have a [SoC](https://en.wikipedia.org/wiki/System_on_a_chip) with a
+* [ARM Cortex-A55](https://en.wikipedia.org/wiki/ARM_Cortex-A55) and a
+* [ARM Cortex-A77](https://en.wikipedia.org/wiki/ARM_Cortex-A77)?
+
+[Phonebloks](https://phonebloks.com/) is an inspiration to try to modularise the design.
+Perhaps the 4G and wifi cards could be each a replaceable module?

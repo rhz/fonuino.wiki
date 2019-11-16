@@ -6,6 +6,8 @@ How much would it cost to have a [SoC](https://en.wikipedia.org/wiki/System_on_a
 * [ARM Cortex-A55](https://en.wikipedia.org/wiki/ARM_Cortex-A55) and a
 * [ARM Cortex-A77](https://en.wikipedia.org/wiki/ARM_Cortex-A77)?
 
+Or perhaps we could use a [RISC-V](https://en.wikipedia.org/wiki/RISC-V) CPU?
+
 [Phonebloks](https://phonebloks.com/) is an inspiration for [modular smartphones](https://en.wikipedia.org/wiki/Modular_smartphone).
 Perhaps the 4G, wifi and camera could be each a replaceable module?
 Having replaceable cameras would be awesome!

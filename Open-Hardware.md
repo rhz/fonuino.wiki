@@ -1,16 +1,43 @@
 Here we will document the hardware choices and specifications for the Foniuno.
 
-### CPU
+## CPU
 
-A useful reference is the [list of ARM microarchitectures](https://en.wikipedia.org/wiki/List_of_ARM_microarchitectures) at Wikipedia.
+The most important question:
+**[RISC-V](https://en.wikipedia.org/wiki/RISC-V), [ARM](https://en.wikipedia.org/wiki/ARM_architecture) or [Power](https://en.wikipedia.org/wiki/Power_ISA)?**
 
-How much would it cost to have a [SoC](https://en.wikipedia.org/wiki/System_on_a_chip) with a
-* [ARM Cortex-A55](https://en.wikipedia.org/wiki/ARM_Cortex-A55) and a
-* [ARM Cortex-A77](https://en.wikipedia.org/wiki/ARM_Cortex-A77)?
+ &nbsp; | RISC-V RV64GC | ARMv8 | Power
+--------|:-------------:|:-----:|:-----:
+instruction set | 32-bit or 16-bit (RVC) | 32-bit or 16-bit (Thumb-2) | 32-bit or 16-bit (VLE)
+address space | 64-bit | 64-bit and 32-bit | 64-bit and 32-bit
+arithmetic | 64-bit | 64-bit and 32-bit | 64-bit and 32-bit
 
-Or perhaps we could use a [RISC-V](https://en.wikipedia.org/wiki/RISC-V) CPU?
+Take into consideration [what Lup Yuen Lee had to say](https://medium.com/@ly.lee/hey-gd32-vf103-on-risc-v-i-surrender-for-now-d39d0c7b0001) about porting [Mynewt OS](https://mynewt.apache.org/) to the development board [GD32 VF103](https://www.gigadevice.com/products/microcontrollers/gd32/risc-v/) on RISC-V.
 
-### Modular design
+According to [this table](https://forums.puri.sm/t/comparing-specs-of-upcoming-linux-phones/), the [PinePhone](https://www.pine64.org/pinephone/) uses an [Allwinner A64](http://files.pine64.org/doc/datasheet/pine64/A64_Datasheet_V1.1.pdf) [SoC](https://en.wikipedia.org/wiki/System_on_a_chip) with a quad-core [ARM Cortex-A53](https://en.wikipedia.org/wiki/ARM_Cortex-A53) and it costs 5 USD per chip.
+The [Librem 5](https://puri.sm/products/librem-5/) uses a [NXP I.MX 8M Quad](https://www.nxp.com/docs/en/data-sheet/IMX8MDQLQCEC.pdf) SoC that also contains a quad-core ARM Cortex-A53 and it costs 20 USD per chip.
+How much would it cost to have a SoC with [ARM Cortex-A55](https://en.wikipedia.org/wiki/ARM_Cortex-A55) and
+[ARM Cortex-A77](https://en.wikipedia.org/wiki/ARM_Cortex-A77) working in parallel using [DynamIQ](https://en.wikipedia.org/wiki/ARM_big.LITTLE#DynamIQ)?
+
+#### Development boards for RISC-V
+
+* [RISC-V cores, SoCs and SoC platforms](https://riscv.org/risc-v-cores/)
+
+#### Development boards for ARM
+
+#### Development boards for Power
+
+#### Useful links
+* [RISC-V website](https://riscv.org/)
+* [List of ARM microarchitectures](https://en.wikipedia.org/wiki/List_of_ARM_microarchitectures)
+* [OpenPOWER Foundation](https://openpowerfoundation.org/)
+* [The Next Step in the OpenPOWER Foundation Journey](https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/)
+* [Open source Power ISA news article at TechRepublic](https://www.techrepublic.com/article/open-source-power-isa-takes-aim-at-intel-and-arm-for-accelerator-driven-computing/)
+
+## Graphics
+
+* [RISC-V-based 3D GPU](https://think-silicon.com/2019/12/02/think-silicon-demonstrates-early-preview-of-industrys-first-risc-v-isa-based-3d-gpu-at-the-risc-v-summit/)
+
+## Modular design
 
 [Phonebloks](https://phonebloks.com/) is an inspiration for [modular smartphones](https://en.wikipedia.org/wiki/Modular_smartphone).
 Perhaps the 4G, wifi and camera could be each a replaceable module?

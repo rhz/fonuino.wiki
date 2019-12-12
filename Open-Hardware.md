@@ -32,6 +32,7 @@ How much would it cost to have a SoC with [ARM Cortex-A55](https://en.wikipedia.
 * [OpenPOWER Foundation](https://openpowerfoundation.org/)
 * [The Next Step in the OpenPOWER Foundation Journey](https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/)
 * [Open source Power ISA news article at TechRepublic](https://www.techrepublic.com/article/open-source-power-isa-takes-aim-at-intel-and-arm-for-accelerator-driven-computing/)
+* [Formal specification of RISC-V ISA in Haskell](https://github.com/mit-plv/riscv-semantics)
 
 ## Graphics
 

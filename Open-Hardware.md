@@ -38,6 +38,10 @@ How much would it cost to have a SoC with [ARM Cortex-A55](https://en.wikipedia.
 
 * [RISC-V-based 3D GPU](https://think-silicon.com/2019/12/02/think-silicon-demonstrates-early-preview-of-industrys-first-risc-v-isa-based-3d-gpu-at-the-risc-v-summit/)
 
+## Root of trust (RoT)
+
+* [OpenTitan](https://opentitan.org/) and its [release post at Google's security blog](https://security.googleblog.com/2019/11/opentitan-open-sourcing-transparent.html)
+
 ## Modular design
 
 [Phonebloks](https://phonebloks.com/) is an inspiration for [modular smartphones](https://en.wikipedia.org/wiki/Modular_smartphone).

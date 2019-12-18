@@ -22,6 +22,7 @@ How much would it cost to have a SoC with [ARM Cortex-A55](https://en.wikipedia.
 
 * [RISC-V cores, SoCs and SoC platforms](https://riscv.org/risc-v-cores/)
 * [SiFive boards and QEMU images](https://www.sifive.com/boards)
+  * [SiFive cores and Core Designer](https://www.sifive.com/core-designer). Note that the SiFive Evaluation Agreement which must be accepted to use SiFive's Core Designer platform is draconian and I declined it. It is a pity given how cool some of these cores are.
 * [Sipeed](https://www.sipeed.com/) boards
   * [Sipeed MAIX GO Suit (MAIX GO + 2.8 inch LCD + ov2640 with M12 lens)](https://www.seeedstudio.com/Sipeed-MAix-GO-Suit-for-RISC-V-AI-IoT-p-2874.html) 40.90 USD:  
 Sipeed MAix Go have on board JTAG&UART based on STM32F103C8, I2S Mic, Speaker, RGB LED, Mic array connector, thumbwheel, TF card Slot and lithium battery manager chip with power path management function, all pins out, with standard M12 lens DVP camera.  

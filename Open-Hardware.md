@@ -21,6 +21,10 @@ How much would it cost to have a SoC with [ARM Cortex-A55](https://en.wikipedia.
 #### Development boards for RISC-V
 
 * [RISC-V cores, SoCs and SoC platforms](https://riscv.org/risc-v-cores/)
+* [Sipeed MAIX GO Suit (MAIX GO + 2.8 inch LCD + ov2640 with M12 lens)](https://www.seeedstudio.com/Sipeed-MAix-GO-Suit-for-RISC-V-AI-IoT-p-2874.html) 40.90 USD:  
+Sipeed MAix Go have on board JTAG&UART based on STM32F103C8, I2S Mic, Speaker, RGB LED, Mic array connector, thumbwheel, TF card Slot and lithium battery manager chip with power path management function, all pins out, with standard M12 lens DVP camera.  
+On [AliExpress](https://www.aliexpress.com/item/33033625035.html?trace=wwwdetail2mobilesitedetail&spm=a2g0o.cart.0.0.70603c00CWZEzO&mp=1) 51.50–75.50 USD
+* [Sipeed Longan Nano - RISC-V GD32VF103CBT6 Development Board](https://www.seeedstudio.com/Sipeed-Longan-Nano-RISC-V-GD32VF103CBT6-Development-Board-p-4205.html) 4.90 USD
 
 #### Development boards for ARM
 

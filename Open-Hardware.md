@@ -35,6 +35,7 @@ On [AliExpress](https://www.aliexpress.com/item/33033625035.html?trace=wwwdetail
 
 #### Useful links
 * [Instruction set architecture](https://en.wikipedia.org/wiki/Instruction_set_architecture)
+* [Comparison of instruction set architectures](https://en.wikipedia.org/wiki/Comparison_of_instruction_set_architectures)
 * [RISC-V website](https://riscv.org/)
 * [List of ARM microarchitectures](https://en.wikipedia.org/wiki/List_of_ARM_microarchitectures)
 * [OpenPOWER Foundation](https://openpowerfoundation.org/)

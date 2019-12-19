@@ -34,6 +34,7 @@ On [AliExpress](https://www.aliexpress.com/item/33033625035.html?trace=wwwdetail
 #### Development boards for Power
 
 #### Useful links
+* [Instruction set architecture](https://en.wikipedia.org/wiki/Instruction_set_architecture)
 * [RISC-V website](https://riscv.org/)
 * [List of ARM microarchitectures](https://en.wikipedia.org/wiki/List_of_ARM_microarchitectures)
 * [OpenPOWER Foundation](https://openpowerfoundation.org/)

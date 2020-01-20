@@ -47,6 +47,7 @@ On [AliExpress](https://www.aliexpress.com/item/33033625035.html?trace=wwwdetail
 * [The Next Step in the OpenPOWER Foundation Journey](https://openpowerfoundation.org/the-next-step-in-the-openpower-foundation-journey/)
 * [Open source Power ISA news article at TechRepublic](https://www.techrepublic.com/article/open-source-power-isa-takes-aim-at-intel-and-arm-for-accelerator-driven-computing/)
 * [Formal specification of RISC-V ISA in Haskell](https://github.com/mit-plv/riscv-semantics)
+* [RISC-V Factory announcement](https://bluespec.com/2019/12/20/bluespec-unveils-groundbreaking-risc-v-factory-empowering-open-source-hardware-developers-to-build-faster-and-more-efficiently/)
 
 ## Graphics
 

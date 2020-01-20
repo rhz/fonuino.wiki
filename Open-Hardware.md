@@ -52,6 +52,7 @@ On [AliExpress](https://www.aliexpress.com/item/33033625035.html?trace=wwwdetail
 ## Graphics
 
 * [RISC-V-based 3D GPU](https://think-silicon.com/2019/12/02/think-silicon-demonstrates-early-preview-of-industrys-first-risc-v-isa-based-3d-gpu-at-the-risc-v-summit/)
+* [Hwacha](http://hwacha.org/)
 
 ## Root of trust (RoT)
 

@@ -23,9 +23,8 @@ The [Librem 5](https://puri.sm/products/librem-5/) uses a [NXP I.MX 8M Quad](htt
 How much would it cost to have a SoC with [ARM Cortex-A55](https://en.wikipedia.org/wiki/ARM_Cortex-A55) and
 [ARM Cortex-A77](https://en.wikipedia.org/wiki/ARM_Cortex-A77) working in parallel using [DynamIQ](https://en.wikipedia.org/wiki/ARM_big.LITTLE#DynamIQ)?
 
-#### Development boards for RISC-V
+#### RISC-V development boards
 
-* [RISC-V cores, SoCs and SoC platforms](https://riscv.org/risc-v-cores/)
 * [SiFive boards and QEMU images](https://www.sifive.com/boards)
   * [SiFive cores and Core Designer](https://www.sifive.com/core-designer). Note that the SiFive Evaluation Agreement which must be accepted to use SiFive's Core Designer platform is draconian and I declined it. It is a pity given how cool some of these cores are.
 * [Sipeed](https://www.sipeed.com/) boards
@@ -34,9 +33,10 @@ Sipeed MAix Go have on board JTAG&UART based on STM32F103C8, I2S Mic, Speaker, R
 On [AliExpress](https://www.aliexpress.com/item/33033625035.html?trace=wwwdetail2mobilesitedetail&spm=a2g0o.cart.0.0.70603c00CWZEzO&mp=1) 51.50–75.50 USD
   * [Sipeed Longan Nano - RISC-V GD32VF103CBT6 Development Board](https://www.seeedstudio.com/Sipeed-Longan-Nano-RISC-V-GD32VF103CBT6-Development-Board-p-4205.html) 4.90 USD
 
-#### Development boards for ARM
+#### RISC-V cores
 
-#### Development boards for Power
+* [RISC-V cores, SoCs and SoC platforms](https://riscv.org/risc-v-cores/)
+* [RISC-V Rocket chip generator in Chisel](https://riscv.org/wp-content/uploads/2015/01/riscv-rocket-chip-generator-workshop-jan2015.pdf)
 
 #### Useful links
 * [Instruction set architecture](https://en.wikipedia.org/wiki/Instruction_set_architecture)

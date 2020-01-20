@@ -1,5 +1,10 @@
 Here we will document the hardware choices and specifications for the Foniuno.
 
+## Hardware design languages
+* [Kami](http://plv.csail.mit.edu/kami/) (Coq framework)
+* [Bluespec](https://bluespec.com/) (Haskell-like)
+* [Chisel](https://www.chisel-lang.org/) (Scala DSL)
+
 ## CPU
 
 The most important question:

@@ -54,6 +54,9 @@ On [AliExpress](https://www.aliexpress.com/item/33033625035.html?trace=wwwdetail
 * [RISC-V-based 3D GPU](https://think-silicon.com/2019/12/02/think-silicon-demonstrates-early-preview-of-industrys-first-risc-v-isa-based-3d-gpu-at-the-risc-v-summit/)
 * [Hwacha](http://hwacha.org/)
 
+## Wireless
+* [SafeG](https://safeg.net/home/)?
+
 ## Root of trust (RoT)
 
 * [OpenTitan](https://opentitan.org/) and its [release post at Google's security blog](https://security.googleblog.com/2019/11/opentitan-open-sourcing-transparent.html)
